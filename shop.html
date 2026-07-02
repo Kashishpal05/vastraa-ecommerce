@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop | Vastraa</title>
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-bar text-center">
+Free shipping across India on orders above &#8377;999 &nbsp;|&nbsp; <a href="help.html">Track Order</a> &nbsp;|&nbsp; <a href="help.html">Need Help?</a>
+</div>
+<nav class="navbar navbar-expand-lg navbar-vastraa navbar-dark py-3">
+  <div class="container">
+    <a class="navbar-brand navbar-brand-vastraa" href="index.html">
+      <img src="assets/images/logo.png" alt="Vastraa logo">
+      VASTRAA
+    </a>
+    <div class="d-flex flex-wrap justify-content-between align-items-center w-100 mt-3 mt-lg-0">
+      <ul class="navbar-nav flex-row flex-wrap gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+        <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+        <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+      </ul>
+      <ul class="navbar-nav flex-row flex-wrap gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="login.html"><i class="bi bi-person"></i> Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-bag"></i> Cart (3)</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="breadcrumb-vastraa">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0"><li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-maroon">Home</a></li><li class="breadcrumb-item active" aria-current="page">Shop</li></ol>
+    </nav>
+  </div>
+</div>
+
+<div class="container my-5">
+  <div class="row g-4">
+    <div class="col-lg-3">
+      <div class="filter-sidebar">
+        <h6><i class="bi bi-funnel"></i> Filters</h6>
+
+        <h6>Category</h6>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catMen" checked><label class="form-check-label" for="catMen">Men</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catWomen" checked><label class="form-check-label" for="catWomen">Women</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catKids"><label class="form-check-label" for="catKids">Kids</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catFootwear" checked><label class="form-check-label" for="catFootwear">Footwear</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catAccessories" checked><label class="form-check-label" for="catAccessories">Accessories</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="catEthnic"><label class="form-check-label" for="catEthnic">Ethnic Wear</label></div>
+
+        <h6>Brand</h6>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="brandEthnic" checked><label class="form-check-label" for="brandEthnic">Vastraa Ethnic</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="brandStudio"><label class="form-check-label" for="brandStudio">Vastraa Studio</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="brandUrban"><label class="form-check-label" for="brandUrban">Urban Vastraa</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="brandFootcraft"><label class="form-check-label" for="brandFootcraft">Vastraa Footcraft</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="brandAccessories"><label class="form-check-label" for="brandAccessories">Vastraa Accessories</label></div>
+
+        <h6>Price Range</h6>
+        <div class="row g-2">
+          <div class="col-6"><input type="number" class="form-control form-control-sm" placeholder="Min" value="500"></div>
+          <div class="col-6"><input type="number" class="form-control form-control-sm" placeholder="Max" value="4500"></div>
+        </div>
+        <input type="range" class="form-range mt-2" min="0" max="5000" value="4500">
+
+        <h6>Customer Rating</h6>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="rate4"><label class="form-check-label" for="rate4">4&#9733; &amp; above</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="rate3"><label class="form-check-label" for="rate3">3&#9733; &amp; above</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="rate2"><label class="form-check-label" for="rate2">2&#9733; &amp; above</label></div>
+
+        <div class="d-grid gap-2 mt-4">
+          <button type="button" class="btn btn-brand btn-sm">Apply Filters</button>
+          <a href="shop.html" class="btn btn-outline-secondary btn-sm">Clear All</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-9">
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+        <p class="mb-2 mb-md-0 text-muted">Showing 1-12 of 48 results</p>
+        <div class="d-flex align-items-center gap-2">
+          <label for="sortSelect" class="mb-0 small text-muted">Sort by</label>
+          <select id="sortSelect" class="form-select form-select-sm">
+            <option>Popularity</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest First</option>
+            <option>Customer Rating</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row row-cols-2 row-cols-md-3 g-4">
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-dark product-tag">Bestseller</span>
+      <a href="product.html"><img src="assets/images/product-1.jpg" alt="Maroon Embroidered Kurta"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Ethnic</div>
+      <div class="product-name">Maroon Embroidered Kurta</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small">(128)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;1899</span>
+        <span class="product-mrp ms-1">&#8377;2499</span>
+        <span class="product-discount ms-1">24% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-success product-tag">New</span>
+      <a href="product.html"><img src="assets/images/product-2.jpg" alt="Teal Flowy Midi Dress"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Studio</div>
+      <div class="product-name">Teal Flowy Midi Dress</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(76)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;2299</span>
+        <span class="product-mrp ms-1">&#8377;2999</span>
+        <span class="product-discount ms-1">23% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      
+      <a href="product.html"><img src="assets/images/product-3.jpg" alt="Navy Cotton Casual Shirt"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Urban Vastraa</div>
+      <div class="product-name">Navy Cotton Casual Shirt</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(54)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;1299</span>
+        <span class="product-mrp ms-1">&#8377;1699</span>
+        <span class="product-discount ms-1">24% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-dark product-tag">Bestseller</span>
+      <a href="product.html"><img src="assets/images/product-4.jpg" alt="Mustard Suede Loafers"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Footcraft</div>
+      <div class="product-name">Mustard Suede Loafers</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small">(203)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;2799</span>
+        <span class="product-mrp ms-1">&#8377;3499</span>
+        <span class="product-discount ms-1">20% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-danger product-tag">Sale</span>
+      <a href="product.html"><img src="assets/images/product-5.jpg" alt="Wine Structured Handbag"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Accessories</div>
+      <div class="product-name">Wine Structured Handbag</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(91)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;1999</span>
+        <span class="product-mrp ms-1">&#8377;2599</span>
+        <span class="product-discount ms-1">23% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-success product-tag">New</span>
+      <a href="product.html"><img src="assets/images/product-6.jpg" alt="Charcoal Chrono Watch"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Timekeepers</div>
+      <div class="product-name">Charcoal Chrono Watch</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small">(167)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;3499</span>
+        <span class="product-mrp ms-1">&#8377;4499</span>
+        <span class="product-discount ms-1">22% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      
+      <a href="product.html"><img src="assets/images/product-7.jpg" alt="Olive Round Sunglasses"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Eyewear</div>
+      <div class="product-name">Olive Round Sunglasses</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i> <span class="text-muted small">(38)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;899</span>
+        <span class="product-mrp ms-1">&#8377;1199</span>
+        <span class="product-discount ms-1">25% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-danger product-tag">Sale</span>
+      <a href="product.html"><img src="assets/images/product-8.jpg" alt="Blush Pleated Dress"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Studio</div>
+      <div class="product-name">Blush Pleated Dress</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(112)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;2099</span>
+        <span class="product-mrp ms-1">&#8377;2799</span>
+        <span class="product-discount ms-1">25% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-dark product-tag">Bestseller</span>
+      <a href="product.html"><img src="assets/images/product-9.jpg" alt="Gold Zari Kurta Set"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Ethnic</div>
+      <div class="product-name">Gold Zari Kurta Set</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small">(245)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;2899</span>
+        <span class="product-mrp ms-1">&#8377;3799</span>
+        <span class="product-discount ms-1">24% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      
+      <a href="product.html"><img src="assets/images/product-10.jpg" alt="Teal Slim Fit Shirt"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Urban Vastraa</div>
+      <div class="product-name">Teal Slim Fit Shirt</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(63)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;1399</span>
+        <span class="product-mrp ms-1">&#8377;1799</span>
+        <span class="product-discount ms-1">22% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      
+      <a href="product.html"><img src="assets/images/product-11.jpg" alt="Maroon Formal Derby Shoes"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Footcraft</div>
+      <div class="product-name">Maroon Formal Derby Shoes</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> <span class="text-muted small">(88)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;3199</span>
+        <span class="product-mrp ms-1">&#8377;3999</span>
+        <span class="product-discount ms-1">20% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="product-card card h-100">
+    <div class="product-thumb-wrap">
+      <span class="badge bg-success product-tag">New</span>
+      <a href="product.html"><img src="assets/images/product-12.jpg" alt="Olive Canvas Tote Bag"></a>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <div class="product-brand">Vastraa Accessories</div>
+      <div class="product-name">Olive Canvas Tote Bag</div>
+      <div class="rating-stars mb-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> <span class="text-muted small">(47)</span></div>
+      <div class="mb-2">
+        <span class="product-price">&#8377;1499</span>
+        <span class="product-mrp ms-1">&#8377;1899</span>
+        <span class="product-discount ms-1">21% off</span>
+      </div>
+      <a href="cart.html" class="btn btn-outline-brand btn-sm w-100 mt-auto">Add to Cart</a>
+    </div>
+  </div>
+</div>
+</div>
+
+      <nav aria-label="Product pagination" class="mt-5">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item"><a class="page-link" href="#">4</a></li>
+          <li class="page-item"><a class="page-link" href="#">Next</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <h6 class="brand-font" style="font-size:1.4rem;">VASTRAA</h6>
+        <p>Vastraa brings you thoughtfully designed ethnic wear, everyday fashion, footwear and accessories for the whole family, crafted for comfort and built to last.</p>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Shop</h6>
+        <a href="shop.html">Men</a>
+        <a href="shop.html">Women</a>
+        <a href="shop.html">Kids</a>
+        <a href="shop.html">Footwear</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Account</h6>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="cart.html">My Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Support</h6>
+        <a href="help.html">Contact Us</a>
+        <a href="help.html">Shipping Policy</a>
+        <a href="help.html">Returns &amp; Refunds</a>
+        <a href="help.html">FAQs</a>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h6>Get in Touch</h6>
+        <a href="tel:+911141234567"><i class="bi bi-telephone me-1"></i> +91 11 4123 4567</a>
+        <a href="mailto:support@vastraa.example"><i class="bi bi-envelope me-1"></i> support@vastraa.example</a>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      &copy; 2026 Vastraa Retail Pvt. Ltd. All rights reserved. This is a fictional brand created for a student project.
+    </div>
+  </div>
+</footer>
+</body>
+</html>
